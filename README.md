@@ -1,6 +1,8 @@
 # SAFIRA 
 
 > **Final Project Release** | AI-Powered Airport Safety, HIRAC (Hazard Identification, Risk Assessment & Control) Report Generator & Aviation Incident Investigation Platform.
+>
+> **Portfolio Demo Notice:** This public deployment is a demo version for portfolio showcase purposes only (by [Nezer](https://www.daniel-mapano.dev/)). The live production system is inaccessible to the public for security purposes.
 
 ---
 
@@ -14,7 +16,7 @@
 *   **Frontend:** React 19, Vite 8, JavaScript (ES6+), Vanilla CSS, `html2pdf.js`, Lucide Icons
 *   **Backend (Node.js Gateway):** Node.js, Express, Axios, CORS, Dotenv, Supabase JS Client, JWT
 *   **Backend (Python AI Microservice):** FastAPI, Uvicorn, Pydantic, Groq SDK (Llama 3.3 70B Versatile), `sentence-transformers` (`all-MiniLM-L6-v2`), PyTorch (CPU-optimized), `pypdf`
-*   **Containerization & Deployment:** Docker, `python:3.11-slim`, Layer Caching
+*   **Containerization & Deployment:** Docker (`python:3.11-slim`, Node.js containers, Layer Caching), Vercel (Frontend & Serverless API), GitHub Actions CI/CD, GitHub Container Registry (GHCR), Trivy Security Scanning
 *   **Database & RAG Vector Engine:** Supabase (PostgreSQL), `pgvector` extension, PL/pgSQL Stored Procedures (`match_documents`)
 *   **Auth & Security:** Custom Mnemonic Key Generator (`AAA-000`), bcrypt hashing, JWT tokens, Multi-layer Prompt Injection Guardrails, Output Allowlist Validation
 
@@ -43,7 +45,8 @@ Standard PyTorch (`pip install torch`) defaults to bundling CUDA GPU acceleratio
 4.  **Multi-Layer Prompt Injection & Guardrail Defense:** 4-layer defense system combining strict XML system directives, zero-width unicode input sanitization, vector thresholding, and output allowlist validation against jailbreak attempts.
 5.  **Passwordless Mnemonic Key Authentication (`AAA-000`):** Zero-trust account access using generated 6-character mnemonic keys with key cylinder turning animations, input auto-formatting, and persistent keyhole quick-login widgets.
 6.  **Hierarchy of Controls & 5x5 Risk Matrix Enforcement:** Automatically validates mitigation actions against Hierarchy of Controls prefixes `(a)` to `(e)` while calculating initial and residual 5x5 matrix risk codes (`Extreme`, `High`, `Moderate`, `Low`) server-side.
-7.  **Containerized Microservice Architecture:** Isolated Python AI backend running inside a lightweight Docker container for optimized resource management and zero setup friction.
+7.  **Containerized Microservice Architecture & CI/CD:** Isolated Python AI and Node.js Gateway Docker containers published to GHCR with automated GitHub Actions CI/CD, Trivy vulnerability scanning, and live health validation gates.
+8.  **Dynamic Sky & Weather Landing Experience:** Real-time landing scene that adapts to local time-of-day phases (`dawn`, `day`, `sunset`, `night`) and live weather conditions, alongside an Admin User Activity & Key Session monitoring view.
 
 ---
 
@@ -116,7 +119,7 @@ Developing SAFIRA expanded my full-stack capabilities into AI engineering, vecto
 
 ### 1. Database Setup
 1. Log in to your **Supabase Console**.
-2. Open the **SQL Editor** and execute the schema definitions inside [migrations.sql](file:///d:/Coding/Client%20Kearck/migrations.sql) to enable `pgvector` and provision tables (`safira_users`, `hirac_reports`, `hirac_rows`, `investigation_reports`, `safety_documents`) and vector match procedures (`match_documents`).
+2. Open the **SQL Editor** and execute the schema definitions inside [migrations.sql](./migrations.sql) to enable `pgvector` and provision tables (`safira_users`, `hirac_reports`, `hirac_rows`, `investigation_reports`, `safety_documents`) and vector match procedures (`match_documents`).
 
 ---
 
