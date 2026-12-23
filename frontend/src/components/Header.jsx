@@ -149,7 +149,7 @@ export default function Header({
             <span className="brand-text">
               Safira{' '}
               <a
-                href="https://daniel-mapano.vercel.app/"
+                href="https://www.daniel-mapano.dev/"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="brand-subtext"
