@@ -1,0 +1,114 @@
+.portfolio-demo-notice {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  margin-top: 16px;
+  padding: 8px 16px;
+  max-width: 680px;
+  border-radius: 16px;
+  background: rgba(255, 255, 255, 0.52);
+  border: 1px solid rgba(15, 23, 42, 0.1);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  box-shadow: 0 2px 10px rgba(15, 23, 42, 0.04);
+  font-family: 'Outfit', 'Inter', sans-serif;
+  box-sizing: border-box;
+}
+
+.portfolio-demo-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 4px 8px;
+  border-radius: 9999px;
+  background: rgba(58, 154, 217, 0.14);
+  border: 1px solid rgba(58, 154, 217, 0.28);
+  color: #0369a1;
+  font-size: 12px;
+  line-height: 16px;
+  font-weight: 600;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.portfolio-demo-icon {
+  width: 12px;
+  height: 12px;
+  flex-shrink: 0;
+}
+
+.portfolio-demo-text {
+  margin: 0;
+  color: #334155;
+  font-size: 12px;
+  line-height: 16px;
+  font-weight: 500;
+  text-align: left;
+  text-wrap: pretty;
+}
+
+/* Night Sky Mode */
+body.sky-night .landing-active .portfolio-demo-notice {
+  background: rgba(15, 23, 42, 0.48);
+  border-color: rgba(200, 220, 255, 0.14);
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.35);
+}
+
+body.sky-night .landing-active .portfolio-demo-badge {
+  background: rgba(56, 189, 248, 0.14);
+  border-color: rgba(125, 211, 252, 0.3);
+  color: #7dd3fc;
+}
+
+body.sky-night .landing-active .portfolio-demo-text {
+  color: rgba(226, 232, 240, 0.78);
+}
+
+/* Dawn Mode */
+body.sky-dawn .landing-active .portfolio-demo-notice {
+  background: rgba(255, 245, 235, 0.45);
+  border-color: rgba(232, 112, 90, 0.24);
+}
+
+body.sky-dawn .landing-active .portfolio-demo-badge {
+  background: rgba(232, 112, 90, 0.16);
+  border-color: rgba(232, 112, 90, 0.35);
+  color: #b8432e;
+}
+
+body.sky-dawn .landing-active .portfolio-demo-text {
+  color: rgba(59, 28, 20, 0.82);
+}
+
+/* Sunset Mode */
+body.sky-sunset .landing-active .portfolio-demo-notice {
+  background: rgba(255, 235, 200, 0.4);
+  border-color: rgba(249, 115, 22, 0.25);
+}
+
+body.sky-sunset .landing-active .portfolio-demo-badge {
+  background: rgba(249, 115, 22, 0.16);
+  border-color: rgba(249, 115, 22, 0.35);
+  color: #c2410c;
+}
+
+body.sky-sunset .landing-active .portfolio-demo-text {
+  color: rgba(59, 28, 20, 0.84);
+}
+
+/* Mobile Layout */
+@media screen and (max-width: 768px) {
+  .portfolio-demo-notice {
+    flex-direction: column;
+    gap: 8px;
+    margin-top: 12px;
+    padding: 8px 12px;
+    max-width: 310px;
+    border-radius: 12px;
+  }
+
+  .portfolio-demo-text {
+    text-align: center;
+  }
+}

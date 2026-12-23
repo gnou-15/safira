@@ -1,6 +1,7 @@
 import React, { useState, useEffect, useMemo, useRef } from 'react';
 import { formatTimestampShort } from '../utils/formatTimestampShort';
 import useTimeAndWeather from '../hooks/useTimeAndWeather';
+import PortfolioDemoNotice from '../components/PortfolioDemoNotice';
 import '../css/LandingPage.css';
 
 export default function LandingPage({
@@ -549,6 +550,8 @@ export default function LandingPage({
             </span>
           </div>
         )}
+
+        <PortfolioDemoNotice />
       </div>
 
       {/* City Skyline Silhouette */}
